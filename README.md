@@ -1,4 +1,4 @@
 # Wingscore
-A powerful notation app that syncs the piano roll with sheet music, making note entry easier on phones and tablets. It automatically normalizes note values based on touch duration—no need to manually choose quarter notes or eighth notes. Capture your inspiration quickly. Supports MIDI export.
+Automatically sets note duration based on key press duration, allowing you to quickly capture your inspiration without having to slowly set quarter notes or eighth notes—even those who don't understand music can get started quickly. It can be exported to multiple formats such as MIDI and staff notation, and supports reading GP format files.
 
 https://github.com/user-attachments/assets/dc2063f2-a7f1-4daa-9190-aa169b3cbba4
